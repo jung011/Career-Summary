@@ -6,7 +6,7 @@ Full-stack
 2025.12.22 ~ 현재
 
 ---
-*Smart Shuttle — 공항 셔틀 실시간 관제 SaaS* (2026.03 ~ 현재 · 1인 풀스택)
+**Smart Shuttle — 공항 셔틀 실시간 관제 SaaS** (2026.03 ~ 현재 · 1인 풀스택)
 
 관리자 웹 · 키오스크 · 고객 앱 · 기사 앱 4종의 멀티테넌트 B2B SaaS를 요구사항 분석부터 2노드 HA 운영까지 단독 구축 (4개 언어 지원)
 
@@ -22,7 +22,7 @@ Full-stack
 기술 스택: Java 21, Spring Boot 4.0, MyBatis, Oracle, Nuxt 4, Vue 3, TypeScript, MapLibre GL, Apache, Tomcat, JUnit, Vitest, Playwright
 
 ---
-*AI CS — 렌터카 고객센터 자동응대 SaaS (RAG · MCP)* (2026.07 ~ 2026.12 · 아키텍처 재설계 · 운영)
+**AI CS — 렌터카 고객센터 자동응대 SaaS (RAG · MCP)** (2026.07 ~ 2026.12 · 아키텍처 재설계 · 운영)
 
 업체별 FAQ로 즉답 · 근거 합성 · 상담원 연결을 판단하는 멀티테넌트 RAG 챗봇. 초기 구현을 MCP 기반 6개 서비스로 재설계해 Kubernetes 운영까지 담당
 
@@ -37,7 +37,7 @@ Full-stack
 기술 스택: Python, FastAPI, MCP, RAG, PostgreSQL(pgvector · RLS), Oracle, OpenAI, Kubernetes, Jenkins, pytest
 
 ---
-*AI CS 플랫폼 — 챗봇 답변엔진 · 사내 메신저* (2026.08 ~ 2026.11 · 답변엔진 공동 개발 · 메신저 1인 풀스택)
+**AI CS 플랫폼 — 챗봇 답변엔진 · 사내 메신저** (2026.08 ~ 2026.11 · 답변엔진 공동 개발 · 메신저 1인 풀스택)
 
 멀티테넌트 CS 플랫폼의 고객용 챗봇 답변엔진을 LLM 도구호출 구조로 재설계하고, 상담원용 사내 메신저를 백엔드부터 화면까지 단독 구축
 
@@ -59,20 +59,20 @@ DevOps
 2025.05 ~ 2025.12.12
 
 ---
-*K8S를 활용한 CI/CD 배포 환경 구축 프로젝트*
+**K8S를 활용한 CI/CD 배포 환경 구축 프로젝트**
 
 - 베어메탈 및 AWS 환경에서 쿠버네티스 기반 배포 인프라 구축
 - CI/CD 파이프라인 설계 및 구현 (Terraform, GitHub Actions, Docker, Helm, Argo CD 활용)
 - 실제 배포환경과 동일한 테스트 환경 구성을 통해 안정적인 배포 프로세스 확보
 - 운용 서버 장애 발생 시 신속한 복구가 가능한 백업 시스템 구축으로 서비스 가용성 향상
 ---
-*사내 ERP 전자결제 시스템 프로젝트*
+**사내 ERP 전자결제 시스템 프로젝트**
 
 - ERP 내 전자결재 기능 개발 및 백엔드 서버 구축
 - CI/CD 파이프라인 기반의 안정적 배포 환경 구성
 - 기술 스택: Spring Boot (Java), MySQL, AWS-S3, AWS-ECR, Kubernetes 
 ---
-*안면인식 및 음주측정 프로젝트*
+**안면인식 및 음주측정 프로젝트**
 
 - 안드로이드 기반 USB 시리얼 통신 및 카메라 안면 인식 기능 개발
 - 백엔드 서버 설계 및 API 개발 (FastAPI 활용)
@@ -87,20 +87,20 @@ DevOps
 2022.08 ~ 2024.08 
 
 --- 
-*종합계전기 프로젝트*
+**종합계전기 프로젝트**
 
 - WinForm 기반 USB 시리얼 통신 기능 및 테스트 자동화 비즈니스 로직 구현
 - 시험 결과 처리, 엑셀 저장, 프린트 기능 등 주요 업무 로직 개발
 - 기술 스택 : Visual Studio 2022 (C#)
 ---
-*ComBoard S/W Project*
+**ComBoard S/W Project**
 
 - FPGA TestBench 개발 및 기능 검증
 - 펌웨어 UART / CAN / Ethernet 인터페이스 검증 및 성능 최적화
 - 타깃 보드 기능 테스트 자동화 시뮬레이터 개발로 검증 효율 향상
 - 기술 스택 : Visual Studio 2022 (C#), Vivado 2020 (Zynq UltraScale+), Linux-Ubuntu  18.04, 
 ---
-*BTM S/W Project*
+**BTM S/W Project**
 
 - FPGA TestBench 개발 및 기능 검증
 - FPGA-MUC 간 BUS 인터페이스 모듈 개발 및 검증 및 최적화
