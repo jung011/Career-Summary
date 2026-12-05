@@ -65,12 +65,14 @@ DevOps
 - CI/CD 파이프라인 설계 및 구현 (Terraform, GitHub Actions, Docker, Helm, Argo CD 활용)
 - 실제 배포환경과 동일한 테스트 환경 구성을 통해 안정적인 배포 프로세스 확보
 - 운용 서버 장애 발생 시 신속한 복구가 가능한 백업 시스템 구축으로 서비스 가용성 향상
+
 ---
 **사내 ERP 전자결제 시스템 프로젝트**
 
 - ERP 내 전자결재 기능 개발 및 백엔드 서버 구축
 - CI/CD 파이프라인 기반의 안정적 배포 환경 구성
 - 기술 스택: Spring Boot (Java), MySQL, AWS-S3, AWS-ECR, Kubernetes 
+
 ---
 **안면인식 및 음주측정 프로젝트**
 
@@ -79,6 +81,7 @@ DevOps
 - 오픈소스 안면인식 모델(dlib CNN, SCRFD InsightFace)을 활용한 추론(Serving) 시스템 구축 및 통합
 - 기술 스택: Android Studio(Java) ,FastAPI, dlib CNN, SCRFD (InsightFace), AWS-S3, AWS-ECR, Kubernetes, Qdrant 
 - 성과: 안드로이드 디바이스와 AI 모델을 연동한 실시간 얼굴 인식·음주 측정 시스템 구현
+
 ---
 
 ## 남부솔루션
@@ -92,6 +95,7 @@ DevOps
 - WinForm 기반 USB 시리얼 통신 기능 및 테스트 자동화 비즈니스 로직 구현
 - 시험 결과 처리, 엑셀 저장, 프린트 기능 등 주요 업무 로직 개발
 - 기술 스택 : Visual Studio 2022 (C#)
+
 ---
 **ComBoard S/W Project**
 
@@ -99,6 +103,7 @@ DevOps
 - 펌웨어 UART / CAN / Ethernet 인터페이스 검증 및 성능 최적화
 - 타깃 보드 기능 테스트 자동화 시뮬레이터 개발로 검증 효율 향상
 - 기술 스택 : Visual Studio 2022 (C#), Vivado 2020 (Zynq UltraScale+), Linux-Ubuntu  18.04, 
+
 ---
 **BTM S/W Project**
 
@@ -108,5 +113,6 @@ DevOps
 - MCU-MCU간 SPI 인터페이스 모듈 개발/검증 및 최적화
 - 타깃 보드 기능 테스트 자동화 시뮬레이터 개발로 검증 효율 향상
 - 기술 스택 : Visual Studio 2022 (C#), STM32CubeIDE, CCS(TMS570)
+
 ---
 
